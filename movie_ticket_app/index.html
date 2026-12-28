@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Ticket App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Movie Ticket App</h1>
+
+    <section>
+        <h2 id="movie_title">SALAAR: Part 2</h2>
+        <p id="show_time">Show: 7:00 PM</p>
+    </section>
+
+    <div id="legend">
+        <span>Available</span> |
+        <span>Locked</span> |
+        <span>Booked</span>
+    </div>
+
+    <div id="seat_grid">
+        <button class="seat available" data-seat="E5">E5</button>
+    </div>
+
+    <section>
+        <p>Selected Seat: <span id="selected_seat">None</span></p>
+        <p>Time Left: <span id="timer">--:--</span></p>
+        <button id="book_btn">Book Now</button>
+        <button id="pay_btn" hidden>Pay Now</button>
+        <button id="cancel_btn" hidden>Cancel</button>
+        <p id="status_msg"></p>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #0f172a;
+    color: #f8fafc;
+    margin: 0;
+    padding: 32px 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 52px;
+    margin: 0 0 16px;
+}
+
+#movie_title {
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+
+#show_time {
+    font-size: 24px;
+    color: #cbd5e1;
+    margin: 0 0 28px;
+}
+
+#legend {
+    font-size: 22px;
+    color: #cbd5e1;
+    margin-bottom: 28px;
+}
+
+#seat_grid {
+    margin: 24px 0;
+}
+
+.seat {
+    height: 110px;
+    width: 110px;
+    border: none;
+    border-radius: 14px;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.seat.available {
+    background-color: #2e7d32;
+}
+
+.seat.locked {
+    background-color: #ed6c02;
+}
+
+.seat.booked {
+    background-color: #c62828;
+    cursor: not-allowed;
+}
+
+section p {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+#selected_seat,
+#timer {
+    font-weight: bold;
+}
+
+#book_btn,
+#pay_btn,
+#cancel_btn {
+    padding: 16px 36px;
+    margin: 16px 8px 8px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#book_btn {
+    background-color: #e11d48;
+}
+
+#pay_btn {
+    background-color: #16a34a;
+}
+
+#cancel_btn {
+    background-color: #475569;
+}
+
+#status_msg {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}
